@@ -6,3 +6,5 @@ is_adult = True
 if user_age >= 18:
     print(f"Пользователь {user_name} совершеннолетний.");
     print(f"Статус доступа: {is_adult}");
+
+
